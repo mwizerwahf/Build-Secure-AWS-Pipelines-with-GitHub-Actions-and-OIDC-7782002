@@ -49,7 +49,7 @@
 terraform {
   backend "s3" {
     # S3 bucket name
-    bucket = "terraform-state-379755567541-us-east-1-an"
+    bucket = "terraform-state-570414588775-us-east-1-oidc"
     
     # Path within the bucket where the state file will be stored
     # Using a descriptive path helps organize multiple projects
